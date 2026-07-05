@@ -1,0 +1,15 @@
+Campania History Viewer
+========================
+
+Open in your browser:
+  http://localhost:8765/Campania-History-Dashboard.html
+
+To start everything (server + browser):
+  Double-click "Campania History Viewer" on your Desktop
+  — or run Start-Italian-History.ps1 from the repo folder
+
+To stop the server:
+  Run Stop-Italian-History.ps1
+
+This file is for reference. The dashboard HTML is gitignored;
+run the launcher to rebuild and serve it locally.
