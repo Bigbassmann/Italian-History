@@ -1,0 +1,7 @@
+node_modules/
+dist/
+output/*.html
+.env
+__pycache__/
+*.pyc
+.server.pid

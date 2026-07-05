@@ -1,0 +1,444 @@
+{
+  "meta": {
+    "title": "Campania History Viewer",
+    "subtitle": "Roman heritage, art, food, travel & military history of southern Italy",
+    "region": "Campania",
+    "capital": "Naples (Napoli)",
+    "country": "Italy",
+    "coordinates": { "lat": 40.8518, "lng": 14.2681 },
+    "builtAt": "",
+    "sources": [
+      "UNESCO World Heritage Sites",
+      "National Archaeological Museum of Naples (MANN)",
+      "Lonely Planet Campania Guide",
+      "National Geographic Campania",
+      "Italia Magnifica Regional Guide"
+    ]
+  },
+  "overview": {
+    "summary": "Campania is one of Italy's most historically layered regions — a volcanic landscape where Greek colonists, Samnite warriors, Roman emperors, medieval kings, and modern Neapolitans have all left indelible marks. From the buried cities of Pompeii and Herculaneum to the cliffside villages of the Amalfi Coast, Campania combines extraordinary archaeological depth with living culinary and artistic traditions.",
+    "highlights": [
+      "Pompeii & Herculaneum — Roman cities frozen by Vesuvius (79 CE)",
+      "Naples — 2,800 years of continuous urban history",
+      "Paestum — among the best-preserved Greek temples in the world",
+      "Amalfi Coast — UNESCO landscape of terraced cliffs and maritime republics",
+      "Capri, Ischia & Procida — islands of emperors, spas, and fishermen",
+      "Royal Palace of Caserta — Europe's largest 18th-century palace",
+      "Neapolitan pizza, buffalo mozzarella & volcanic wines"
+    ],
+    "geography": {
+      "area": "13,590 km²",
+      "population": "~5.7 million",
+      "borders": "Lazio (north), Molise (northeast), Puglia (east), Basilicata (southeast)",
+      "coastline": "Tyrrhenian Sea — 350 km of dramatic coastline",
+      "volcano": "Mount Vesuvius — mainland Europe's only active volcano (last eruption 1944)"
+    }
+  },
+  "timeline": [
+    { "era": "8th–6th c. BCE", "event": "Greek colonists found Cumae, Naples (Neapolis), and Paestum (Poseidonia) — Magna Graecia flourishes" },
+    { "era": "4th–3rd c. BCE", "event": "Samnite Wars — mountain peoples resist Roman expansion; Capua falls to Rome in 211 BCE" },
+    { "era": "1st c. BCE–1st c. CE", "event": "Campania becomes Rome's playground — villas of emperors at Baiae, Capri, and Oplontis" },
+    { "era": "79 CE", "event": "Mount Vesuvius erupts, burying Pompeii, Herculaneum, Stabiae, and Oplontis under ash and pyroclastic flows" },
+    { "era": "476–1137", "event": "Byzantine, Lombard, Norman, and Swabian rule reshape Naples and the Amalfi maritime republic" },
+    { "era": "1282–1816", "event": "Kingdom of Naples under Angevin, Aragonese, Spanish, and Bourbon dynasties" },
+    { "era": "1734–1860", "event": "Bourbon Kingdom of the Two Sicilies — Caserta palace, MANN collections, and Neapolitan enlightenment" },
+    { "era": "1860", "event": "Garibaldi's Expedition of the Thousand — unification of Italy begins in the south" },
+    { "era": "1943", "event": "Allied landings at Salerno (Operation Avalanche) — key WWII campaign in Italy" },
+    { "era": "1995–present", "event": "UNESCO listings for historic Naples, Amalfi Coast, and Cilento; ongoing Pompeii conservation"
+    }
+  ],
+  "romanHistory": {
+    "title": "Roman Campania",
+    "intro": "Campania was the most prized region of the Roman world — the 'Campania Felix' (Happy Campania) where senators and emperors built seaside villas, attended games at Capua's amphitheater, and sailed to Capri. The eruption of Vesuvius in 79 CE preserved an entire cross-section of Roman daily life.",
+    "sites": [
+      {
+        "id": "pompeii",
+        "name": "Pompeii Archaeological Park",
+        "location": "Pompei, NA",
+        "period": "6th c. BCE – 79 CE",
+        "unesco": true,
+        "description": "A thriving Roman town of ~11,000 people buried under 4–6 meters of ash and pumice. Excavations since 1748 reveal forum, amphitheater, baths, brothels, bakeries, and frescoed villas — the most complete picture of Roman urban life anywhere.",
+        "mustSee": ["Forum & Basilica", "House of the Faun (Alexander Mosaic replica on site)", "Amphitheater (oldest surviving Roman stone amphitheater)", "Villa of the Mysteries", "Lupanar (brothel frescoes)", "Garden of the Fugitives (plaster casts of victims)"],
+        "tip": "Arrive at opening (8:30 AM) or visit November–March. Allow 4–6 hours. Pair with MANN in Naples for artifacts removed from site."
+      },
+      {
+        "id": "herculaneum",
+        "name": "Herculaneum (Ercolano)",
+        "location": "Ercolano, NA",
+        "period": "6th c. BCE – 79 CE",
+        "unesco": true,
+        "description": "Wealthier seaside resort buried by pyroclastic flows rather than ash — preserving wooden beams, furniture, food, and upper floors that Pompeii lost. Smaller and more intimate than Pompeii.",
+        "mustSee": ["House of the Wooden Partition", "Villa of the Papyri (scrolls at MANN)", "Thermopolium (Roman fast-food counter)", "Boat houses with skeletons of those who fled to the shore"],
+        "tip": "Easier half-day visit than Pompeii. Circumvesuviana train from Naples (Ercolano Scavi stop)."
+      },
+      {
+        "id": "oploontis",
+        "name": "Oplontis (Villa Poppaea)",
+        "location": "Torre Annunziata, NA",
+        "period": "1st c. CE",
+        "unesco": true,
+        "description": "Luxurious imperial villa possibly belonging to Poppaea Sabina, wife of Nero. Exceptional Second Style wall paintings and garden peristyle.",
+        "mustSee": ["Cubiculum frescoes", "Swimming pool complex", "Garden colonnade"],
+        "tip": "Often overlooked — quiet alternative when Pompeii is crowded."
+      },
+      {
+        "id": "paestum",
+        "name": "Paestum Archaeological Park",
+        "location": "Capaccio Paestum, SA",
+        "period": "6th–3rd c. BCE",
+        "unesco": true,
+        "description": "Former Greek colony Poseidonia with three magnificent Doric temples — Temple of Hera (c. 550 BCE), Temple of Neptune (c. 450 BCE), and Temple of Athena. Rediscovered in the 18th century when malaria kept locals away.",
+        "mustSee": ["Temple of Neptune (best preserved)", "Tomb of the Diver (5th c. BCE Greek painting)", "Paestum Museum"],
+        "tip": "Combine with buffalo mozzarella farms in the nearby Piana del Sele."
+      },
+      {
+        "id": "baiae",
+        "name": "Baiae Archaeological Park",
+        "location": "Bacoli, NA",
+        "period": "1st c. BCE – 4th c. CE",
+        "description": "The 'Las Vegas of the Roman world' — emperors and elites built palatial villas on the Phlegraean Fields. Much now underwater at the Parco Sommerso di Baia.",
+        "mustSee": ["Temple of Mercury (domed thermal hall)", "Villa of the Ambulatio", "Underwater archaeological park (snorkel/diving tours)"],
+        "tip": "Take bus from Pozzuoli; combine with Cumae and the Flavian Amphitheater."
+      },
+      {
+        "id": "cumae",
+        "name": "Cumae Archaeological Park",
+        "location": "Bacoli, NA",
+        "period": "8th c. BCE –",
+        "description": "Italy's first Greek colony (c. 740 BCE). The Sybil's cave — entrance to the underworld in Virgil's Aeneid — and the acropolis with Temple of Apollo.",
+        "mustSee": ["Antro della Sibilla (Sibyl's cave)", "Acropolis ruins", "Views over the Bay of Naples"],
+        "tip": "Wear sturdy shoes; uneven volcanic terrain."
+      },
+      {
+        "id": "capua-amphitheater",
+        "name": "Amphitheater of Capua",
+        "location": "Santa Maria Capua Vetere, CE",
+        "period": "1st c. CE",
+        "description": "Second-largest Roman amphitheater after the Colosseum. Spartacus trained at the nearby gladiator school before leading the slave revolt (73–71 BCE).",
+        "mustSee": ["Underground corridors", "Gladiator Museum", "Tomb of the Roman matron (nearby)"],
+        "tip": "Less crowded than Pompeii's amphitheater with similar architecture."
+      },
+      {
+        "id": "pozzuoli-amphitheater",
+        "name": "Flavian Amphitheater (Pozzuoli)",
+        "location": "Pozzuoli, NA",
+        "period": "1st c. CE",
+        "description": "Third-largest Roman amphitheater. Subterranean chambers exceptionally preserved — cages, lifts, and corridors for gladiatorial spectacles.",
+        "mustSee": ["Underground hypogeum", "Arena floor", "Rione Terra (ancient city quarter)"],
+        "tip": "Metro Line 2 to Pozzuoli; walkable from port."
+      }
+    ],
+    "dailyLife": {
+      "title": "Roman Life in Campania",
+      "topics": [
+        { "topic": "Thermae (Baths)", "detail": "Public bathing was social ritual. Pompeii's Stabian Baths and Forum Baths show the progression: apodyterium (changing), tepidarium (warm), caldarium (hot), frigidarium (cold)." },
+        { "topic": "Thermopolia", "detail": "Fast-food counters with built-in dolia (jars) for hot food. Over 80 identified in Pompeii — workers ate on the go." },
+        { "topic": "Villa Culture", "detail": "Wealthy Romans escaped August heat in coastal villas. Oplontis and the Bay of Naples villas featured peristyle gardens, triclinia (dining rooms), and elaborate fresco programs." },
+        { "topic": "Religion", "detail": "Temples to Jupiter, Apollo, Isis (Pompeii's Temple of Isis is remarkably complete), and household lararia (shrines) show layered public and private worship." },
+        { "topic": "Entertainment", "detail": "Amphitheaters for gladiators, theaters for drama, palaestra for exercise, and brothels (lupanar) — all documented archaeologically." }
+      ]
+    }
+  },
+  "artAndCulture": {
+    "title": "Art & Culture",
+    "intro": "Campania holds one of the world's greatest concentrations of Greco-Roman art, plus Baroque masterpieces and a living folk tradition — from presepe (Nativity) craftsmanship to Neapolitan song.",
+    "museums": [
+      {
+        "name": "National Archaeological Museum of Naples (MANN)",
+        "location": "Piazza Museo, Naples",
+        "highlights": [
+          "Farnese Collection — Hercules, Farnese Bull (largest ancient marble group), Farnese Atlas",
+          "Alexander Mosaic from Pompeii's House of the Faun",
+          "Pompeii & Herculaneum frescoes, mosaics, silverware, and carbonized papyrus",
+          "Secret Cabinet (Gabinetto Segreto) — Roman erotic art",
+          "Campania in the Roman Era — 20 rooms of regional sculpture"
+        ],
+        "hours": "Wed–Mon 9:00–19:30; closed Tue",
+        "tip": "Visit BEFORE Pompeii/Herculaneum to understand what you'll see in situ."
+      },
+      {
+        "name": "Museum and Real Bosco di Capodimonte",
+        "location": "Via Miano, Naples",
+        "highlights": [
+          "Caravaggio — Flagellation of Christ, Seven Works of Mercy",
+          "Titian, Raphael, Masaccio, and Neapolitan Baroque masters",
+          "Royal apartments of the Bourbon palace",
+          "Porcelain room and arms collection"
+        ],
+        "tip": "Allow half a day. Bus from Piazza Museo area."
+      },
+      {
+        "name": "Sansevero Chapel (Cappella Sansevero)",
+        "location": "Via Francesco de Sanctis, Naples",
+        "highlights": [
+          "Veiled Christ by Giuseppe Sanmartino — masterpiece of marble illusionism",
+          "Anatomical Machines — preserved circulatory systems",
+          "Allegorical sculptures by Queirolo and Corradini"
+        ],
+        "tip": "Book timed entry online; strict no-photo policy."
+      },
+      {
+        "name": "Certosa di San Martino",
+        "location": "Vomero hill, Naples",
+        "highlights": [
+          "Neapolitan Baroque art and presepe (Nativity) collection",
+          "Panoramic views over the bay",
+          "Monastic architecture and cloisters"
+        ]
+      }
+    ],
+    "movements": [
+      {
+        "name": "Pompeian Fresco Styles",
+        "period": "2nd c. BCE – 79 CE",
+        "description": "Four styles defined by Mau: (1) structural/masonry imitation, (2) architectural illusionism, (3) ornamental fantasy, (4) intricate architectural frames. Best examples at Villa of the Mysteries and House of the Vettii."
+      },
+      {
+        "name": "Neapolitan Baroque",
+        "period": "17th–18th c.",
+        "description": "Cosimo Fanzago, Luigi Vanvitelli (Caserta palace architect), and churches like Gesù Nuovo and San Gregorio Armeno define the city's dramatic stone facades and gilt interiors."
+      },
+      {
+        "name": "Caravaggio in Naples",
+        "period": "1606–1610",
+        "description": "Caravaggio fled Rome to Naples twice, painting major commissions that influenced the Caravaggisti school. Works at Capodimonte and Pio Monte della Misericordia (Seven Works of Mercy)."
+      },
+      {
+        "name": "Presepe Napoletano",
+        "period": "18th c.–present",
+        "description": "The Neapolitan Nativity scene tradition — Via San Gregorio Armeno craftsmen create elaborate figurines year-round. UNESCO intangible heritage candidate."
+      }
+    ]
+  },
+  "foodAndWine": {
+    "title": "Food & Wine",
+    "intro": "Campania is the birthplace of pizza, home to Italy's most celebrated mozzarella, and a wine region shaped by volcanic soils. Food here is not garnish — it is identity.",
+    "dishes": [
+      {
+        "name": "Pizza Napoletana",
+        "description": "UNESCO intangible heritage (2017). Soft, charred cornicione from wood-fired ovens (450°C). Marinara (tomato, garlic, oregano) and Margherita (tomato, mozzarella, basil) are canonical.",
+        "where": "L'Antica Pizzeria da Michele, Sorbillo, Gino Sorbillo — but neighborhood pizzerias often excel.",
+        "tip": "Eat standing at the counter (al banco) for the authentic experience and lower price."
+      },
+      {
+        "name": "Mozzarella di Bufala Campana DOP",
+        "description": "Fresh cheese from water buffalo milk — elastic, milky, slightly tangy. Produced in Caserta, Salerno, and Naples provinces.",
+        "where": "Caseificios in Paestum area; Mercato della Pignasecca in Naples.",
+        "tip": "Eat within hours of production — caprese with San Marzano tomatoes."
+      },
+      {
+        "name": "Pasta e Fagioli / Pasta e Ceci",
+        "description": "Peasant staples elevated to art — pasta with beans or chickpeas, often with pasta mista (mixed pasta shapes).",
+        "where": "Trattorias in Spaccanapoli quarter."
+      },
+      {
+        "name": "Sfogliatella",
+        "description": "Shell-shaped pastry — riccia (crispy layers) or frolla (shortcrust). Filled with ricotta, semolina, and candied citrus.",
+        "where": "Pintauro, Mary, Attanasio (near Central Station)."
+      },
+      {
+        "name": "Babà al Rum",
+        "description": "Yeasted cake soaked in rum syrup — Neapolitan via Polish-French tradition.",
+        "where": "Pasticceria Scaturchio (Piazza San Domenico Maggiore)."
+      },
+      {
+        "name": "Spaghetti alle Vongole",
+        "description": "Spaghetti with clams — verace (small Mediterranean clams) in bianco or con pomodoro.",
+        "where": "Ristorante da Dora, Trattoria da Nennella (Borgo Marinari)."
+      },
+      {
+        "name": "Ragù Napoletano",
+        "description": "Slow-cooked meat sauce — not to be confused with quick Bolognese. Sunday tradition simmered for hours.",
+        "where": "Home kitchens; Trattoria da Nennella."
+      },
+      {
+        "name": "Limoncello",
+        "description": "Lemon liqueur from Sorrento/Amalfi coast lemons (Sfusato Amalfitano).",
+        "where": "Amalfi coast limoncello shops; I Giardini di Cataldo in Sorrento."
+      }
+    ],
+    "wines": [
+      { "name": "Aglianico del Taburno / Taurasi", "type": "Red", "note": "Southern Italy's noblest red — powerful, age-worthy, from Irpinia hills." },
+      { "name": "Greco di Tufo", "type": "White", "note": "Mineral, structured white from volcanic tufo soils near Avellino." },
+      { "name": "Fiano di Avellino", "type": "White", "note": "Honeyed, floral white — one of Italy's great native varieties." },
+      { "name": "Falanghina", "type": "White", "note": "Crisp coastal white — perfect with seafood." },
+      { "name": "Lacryma Christi del Vesuvio", "type": "Red/White/Rosato", "note": "'Tears of Christ' — wines from Vesuvius slopes; unique volcanic terroir." },
+      { "name": "Costa d'Amalfi DOC", "type": "White/Rosato", "note": "Terraced vineyard wines from the Amalfi coast cliffs." }
+    ],
+    "markets": [
+      "Mercato di Porta Nolana — fish, produce, Neapolitan street life",
+      "Mercato della Pignasecca — oldest open-air market in Naples",
+      "Mercato di Antignano — Vomero neighborhood market"
+    ]
+  },
+  "travel": {
+    "title": "Travel Guide",
+    "intro": "Campania rewards slow travel. Use Naples as a hub, day-trip to ruins and coast, and stay overnight on the Amalfi Coast or islands to escape day-trippers.",
+    "destinations": [
+      {
+        "name": "Naples Historic Centre",
+        "type": "City",
+        "unesco": true,
+        "days": "2–3",
+        "highlights": ["Spaccanapoli street", "Castel dell'Ovo", "Castel Nuovo (Maschio Angioino)", "Royal Palace", "Underground Naples (Napoli Sotterranea)"],
+        "tip": "Walk everywhere in the centro storico; watch for vespas on narrow lanes."
+      },
+      {
+        "name": "Amalfi Coast",
+        "type": "Coastline",
+        "unesco": true,
+        "days": "2–4",
+        "highlights": ["Positano", "Amalfi (duomo)", "Ravello (Villa Rufolo, Villa Cimbrone)", "Path of the Gods hiking trail"],
+        "tip": "SITA/SITA Sud buses from Sorrento; roads are narrow — consider ferry between towns in summer."
+      },
+      {
+        "name": "Capri",
+        "type": "Island",
+        "days": "1–2",
+        "highlights": ["Blue Grotto (Grotta Azzurra)", "Faraglioni sea stacks", "Villa Jovis (Tiberius's palace)", "Gardens of Augustus"],
+        "tip": "Overnight stay after day-trippers leave. Ferry from Naples Molo Beverello or Sorrento."
+      },
+      {
+        "name": "Ischia",
+        "type": "Island",
+        "days": "1–2",
+        "highlights": ["Thermal spas", "Aragonese Castle", "Giardini la Mortella", "Sant'Angelo fishing village"],
+        "tip": "More relaxed and affordable than Capri; great for wellness."
+      },
+      {
+        "name": "Procida",
+        "type": "Island",
+        "days": "1",
+        "highlights": ["Marina Corricella (colorful fishing port)", "Terra Murata", "Film location for 'Il Postino'"],
+        "tip": "Italy's Capital of Culture 2022 — smallest and quietest of the three main islands."
+      },
+      {
+        "name": "Sorrento",
+        "type": "Town",
+        "days": "1–2",
+        "highlights": ["Cliff-top views", "Gateway to Amalfi Coast and Capri", "Limoncello shops", "Baths of Queen Giovanna"],
+        "tip": "Circumvesuviana train hub — base for Pompeii day trips."
+      },
+      {
+        "name": "Royal Palace of Caserta",
+        "type": "Palace",
+        "unesco": true,
+        "days": "0.5–1",
+        "highlights": ["Vanvitelli's 1,200-room palace", "Grand cascade waterfall", "English garden", "Italian Baroque interiors"],
+        "tip": "30 min by train from Naples; larger by volume than Versailles."
+      },
+      {
+        "name": "Cilento Coast",
+        "type": "Coastline",
+        "unesco": true,
+        "days": "2–3",
+        "highlights": ["Paestum temples", "Velia/Elea archaeological site", "Palinuro sea caves", "Mediterranean diet origins (UNESCO)"],
+        "tip": "Less touristy alternative to Amalfi; excellent for food and archaeology."
+      }
+    ],
+    "transport": {
+      "trains": [
+        "Trenitalia/Italo high-speed — Rome to Naples in ~1 hour 10 min",
+        "Circumvesuviana — Naples to Pompeii (Pompei Scavi), Ercolano, Sorrento (~30–60 min)",
+        "Metro Line 1 — Naples city (Garibaldi to Piscinola)",
+        "Metro Line 2 — Pozzuoli, Campi Flegrei"
+      ],
+      "ferries": [
+        "NLG, Caremar, SNAV — Naples Molo Beverello to Capri, Ischia, Procida, Sorrento",
+        "Summer ferries along Amalfi Coast (Positano, Amalfi, Salerno)"
+      ],
+      "cards": [
+        "Campania Artecard — combined transport + museum entry (3–7 days)",
+        "Unico Campania — regional public transport pass"
+      ]
+    },
+    "bestSeasons": [
+      { "season": "Spring (Apr–May)", "pros": "Wildflowers, mild weather, fewer crowds", "cons": "Easter can be busy" },
+      { "season": "Autumn (Sep–Oct)", "pros": "Warm sea, harvest season, grape festivals", "cons": "Occasional rain" },
+      { "season": "Summer (Jun–Aug)", "pros": "Beach weather, festivals", "cons": "Hot, crowded, expensive — 35°C+ common" },
+      { "season": "Winter (Nov–Mar)", "pros": "Empty ruins, lowest prices", "cons": "Rain, some ferry reductions, shorter museum hours" }
+    ]
+  },
+  "militaryHistory": {
+    "title": "Military History",
+    "intro": "Campania's strategic position — fertile plains, excellent harbors, and routes to Rome — made it a battleground from antiquity through World War II.",
+    "conflicts": [
+      {
+        "name": "Samnite Wars",
+        "period": "343–290 BCE",
+        "summary": "The Samnites of the Apennine mountains fought three wars against Rome for control of Campania. Roman victory established Rome as dominant power in central-southern Italy.",
+        "keyEvent": "Battle of the Caudine Forks (321 BCE) — Samnites humiliated a Roman army at mountain passes near Benevento.",
+        "site": "Benevento — Trajan's Arch commemorates later Roman consolidation."
+      },
+      {
+        "name": "Second Punic War — Capua",
+        "period": "216–211 BCE",
+        "summary": "After Cannae, Capua defected to Hannibal, providing winter quarters for his army. Rome recaptured the city after siege, executing leaders and confiscating land.",
+        "keyEvent": "Siege of Capua (211 BCE) — Roman punishment was severe; Capua lost self-governance.",
+        "site": "Capua — amphitheater and gladiator school linked to Spartacus a century later."
+      },
+      {
+        "name": "Servile War (Spartacus Revolt)",
+        "period": "73–71 BCE",
+        "summary": "Spartacus trained at Capua's ludus (gladiator school) before leading the largest slave rebellion against Rome. After victories across Italy, his army was crushed.",
+        "keyEvent": "Final battle — crucifixion of 6,000 survivors along the Appian Way.",
+        "site": "Amphitheater of Capua and Gladiator Museum."
+      },
+      {
+        "name": "Social War (Bellum Sociale)",
+        "period": "91–88 BCE",
+        "summary": "Italian allies (socii) rebelled for Roman citizenship. Pompeii sided with the rebels; Sulla besieged the city.",
+        "keyEvent": "Siege of Pompeii — Roman general Sulla captured the city, leaving archaeological evidence of ballista bolts.",
+        "site": "Pompeii — siege damage visible in walls."
+      },
+      {
+        "name": "Vesuvius Eruption",
+        "period": "79 CE",
+        "summary": "While not a military event, Pliny the Younger's letters describe the eruption as a catastrophe requiring naval rescue — the Roman fleet at Misenum responded under his uncle Pliny the Elder, who died at Stabiae.",
+        "keyEvent": "Pliny the Elder's rescue mission — one of antiquity's most detailed disaster accounts.",
+        "site": "Castello di Baia (Misenum naval base ruins)."
+      },
+      {
+        "name": "Garibaldi & the Unification",
+        "period": "1860",
+        "summary": "Giuseppe Garibaldi's Thousand Redshirts landed in Sicily, then mainland. The Kingdom of the Two Sicilies fell; Campania joined the new Kingdom of Italy.",
+        "keyEvent": "Battle of the Volturno (1860) — Garibaldi's forces defeated the Bourbon army near Caserta.",
+        "site": "Naples — Piazza del Plebiscito, Royal Palace transition."
+      },
+      {
+        "name": "Operation Avalanche — Salerno Landings",
+        "period": "September 1943",
+        "summary": "Allied invasion of mainland Italy — US Fifth Army under Clark landed at Salerno beaches against fierce German resistance. Paestum area beaches were landing zones.",
+        "keyEvent": "Salerno landings (9 Sep 1943) — opened the Italian Campaign; preceded by armistice with Italy (8 Sep).",
+        "site": "Salerno War Cemetery; Paestum landing beaches; Museum of Peace at Montesole (Caserta)."
+      },
+      {
+        "name": "Bombing of Naples",
+        "period": "1940–1943",
+        "summary": "Allied air raids targeted Naples port and industrial areas. The city suffered heavy damage; San Lorenzo district was devastated. Naples was first major Italian city liberated (1 Oct 1943).",
+        "keyEvent": "Four days of Naples (Quattro giornate di Napoli) — popular uprising against German occupation, 27–30 Sep 1943.",
+        "site": "Museum of the Four Days of Naples (Palazzo di Capodimonte area)."
+      }
+    ],
+    "fortifications": [
+      { "name": "Castel Sant'Elmo", "era": "Medieval/Spanish", "note": "Star-shaped fortress dominating Naples — views over entire bay" },
+      { "name": "Castel dell'Ovo", "era": "Norman", "note": "Oldest castle in Naples — on Megaride islet, legend of Virgil's egg" },
+      { "name": "Castel Nuovo (Maschio Angioino)", "era": "Angevin", "note": "Triumphal arch entrance; Aragonese fortress by the port" },
+      { "name": "Aragonese Castle (Ischia)", "era": "Aragonese", "note": "Connected by stone bridge — defended against pirates and invaders" },
+      { "name": "Nisida & Baiae", "era": "Roman/Modern", "note": "Misenum was headquarters of the Roman Mediterranean fleet (Classis Misenensis)" }
+    ]
+  },
+  "glossary": {
+    "Magna Graecia": "Greater Greece — Greek colonies in southern Italy, 8th–3rd c. BCE",
+    "Campania Felix": "Happy/Fertile Campania — Roman name for the region's blessed landscape",
+    "Samnites": "Oscan-speaking mountain people who contested Roman expansion",
+    "Circumvesuviana": "Commuter railway circling Mount Vesuvius — essential for archaeology day trips",
+    "DOP": "Denominazione di Origine Protetta — EU protected designation of origin",
+    "Presepe": "Nativity scene — Neapolitan artisan tradition on Via San Gregorio Armeno",
+    "Spaccanapoli": "The street that 'splits Naples' — decumanus through the Greco-Roman core",
+    "Socii": "Italian allies of Rome who fought in the Social War for citizenship",
+    "Classis Misenensis": "Roman fleet based at Misenum — largest naval force in the Mediterranean",
+    "Sfusato Amalfitano": "Amalfi lemon variety — large, fragrant, used for limoncello",
+    "Tufo": "Volcanic rock — Campania's wine terroir, especially around Avellino and Vesuvius"
+  }
+}
